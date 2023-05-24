@@ -19,7 +19,7 @@ La carpeta "Código fuente" contiene todo el código de la aplicación TVGuide. 
 
 ## Instrucciones de Uso
 
-Clona el repositorio en tu máquina local utilizando el comando git clone https://github.com/tu_usuario/TVGuide.git.
+Clona el repositorio en tu máquina local utilizando el comando git clone https://github.com/opaola/TVGuide.git.
 
 Abre el diagrama UML "TVGuide_Diagrama.png" para comprender la estructura general de la aplicación.
 
